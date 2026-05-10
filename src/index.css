@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body{
+  direction: rtl;
+  background-color: #171717;
+}
+
+td{
+  padding: 12px 4px;
+}
